@@ -1,3 +1,6 @@
+
+![nta](https://github.com/MaheshShukla1/SOC-Security-Notes/assets/95337825/e41bbddd-d92b-4b8c-84af-44bdf1434522)
+
 Understanding Network Traffic Analysis (NTA)
 Network Traffic Analysis (NTA) is a crucial aspect of modern cybersecurity, offering insights into network activities, identifying anomalies, and enhancing threat detection capabilities. Let's delve deeper into NTA to understand its significance and how it can empower organizations to strengthen their security posture.
 
