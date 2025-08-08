@@ -1,5 +1,3 @@
-# Log Analysis Basics
-
 ## Overview
 
 Logs are detailed records created by computers, servers, and network devices that track events and activities. For SOC analysts, analyzing these logs is crucial to understand what’s happening within an environment, detect potential security threats, and troubleshoot issues effectively.
